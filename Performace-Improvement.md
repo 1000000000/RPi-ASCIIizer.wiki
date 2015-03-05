@@ -5,6 +5,8 @@ Currently one of the largest issues plaguing the ASCIIization portion of this pr
 ###Ideas:
 
 1. Skip redundant tiles in tileset (IMPLEMENTED)
+2. Instead of using tileset image load the tileset from a NumPy file
+3. Change the way that the data is organized in the tileset: instead of having 256 8x6 arrays that represent the tiles, have 48 arrays of size 256 that represent a single pixel in each of the tiles (i.e. the first one would contain info on which tiles have the (0,0) pixel on or off)
 
 ---
 
