@@ -27,7 +27,7 @@ Currently one of the largest issues plaguing the ASCIIization portion of this pr
 |-----------|-----------------|-----------------------------------|
 | 24.5354 s | 24.212 s        | 0.3234 s                          |
 
-####Commit [2eaab85](https://github.com/1000000000/RPi-ASCIIizer/commit/2eaab857bd69410882e5386bf60ad2e363f3619d):
+####Commit [46750d7](https://github.com/1000000000/RPi-ASCIIizer/commit/46750d781d61e7bd995c247bcb6f25ad7ecf84af):
 
 | asciize() | getSimilarity() | asciize() without getSimilarity() |
 |-----------|-----------------|-----------------------------------|
@@ -46,3 +46,30 @@ Currently one of the largest issues plaguing the ASCIIization portion of this pr
 | asciize() | getSimilarity() | asciize() without getSimilarity() |
 |-----------|-----------------|-----------------------------------|
 | -0.9828 s | -1.0024 s       | +0.0196 s                         |
+
+####Commit [2eaab85](https://github.com/1000000000/RPi-ASCIIizer/commit/2eaab857bd69410882e5386bf60ad2e363f3619d):
+
+Note that getSimilarity() was removed in this commit.
+
+| asciize() |
+|-----------|
+| 0.815 s   |
+| 0.810 s   |
+| 0.833 s   |
+| 0.854 s   |
+| 0.801 s   |
+
+#####Averages:
+| asciize() |
+|-----------|
+| 0.8226 s  |
+
+#####Changes (from commit [accc51e](https://github.com/1000000000/RPi-ASCIIizer/commit/accc51e32cac9e83cea3ed0af65626bdeeeb4fec))
+| asciize()  | asciize() without getSimilarity() |
+|------------|-----------------------------------|
+| -23.7128 s | +0.4992 s                         | 
+
+#####Changes (from commit [46750d7](https://github.com/1000000000/RPi-ASCIIizer/commit/46750d781d61e7bd995c247bcb6f25ad7ecf84af))
+| asciize()  | asciize() without getSimilarity() |
+|------------|-----------------------------------|
+| -22.7300 s | +0.4796 s                         | 
